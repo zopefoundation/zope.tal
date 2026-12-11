@@ -10,7 +10,9 @@ repos:
     - id: check-toml
     - id: check-yaml
     - id: end-of-file-fixer
+      exclude: ^src/zope/tal/tests/(input|output)/
     - id: trailing-whitespace
+      exclude: ^src/zope/tal/tests/(input|output)/
   - repo: https://github.com/pycqa/isort
     rev: "8.0.1"
     hooks:

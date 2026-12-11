@@ -24,3 +24,6 @@ additional-rules = [
     "recursive-include src *.pt",
     "recursive-include src *.xml",
 ]
+
+[pre-commit]
+whitespace-exclude = "^src/zope/tal/tests/(input|output)/"
