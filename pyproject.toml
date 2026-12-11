@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.tal"
-version = "6.1"
+version = "6.2.dev0"
 description = "Zope Template Application Language (TAL)"
 license = "ZPL-2.1"
 classifiers = [
